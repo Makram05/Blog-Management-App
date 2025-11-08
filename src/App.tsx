@@ -35,7 +35,7 @@ const App = () => {
           <section className="mx-auto p-6">
 
             <div>
-              <button onClick={openModalForNewBlog} className="flex justify-center items-center px-4 py-2 rounded ml-[7rem] bg-gray-700 *
+              <button onClick={openModalForNewBlog} className="flex justify-center items-center px-4 py-2 rounded ml-[7rem] bg-gray-700 
               text-white mb-4">Add New Blog <IoMdAddCircle className="ml-[0.5rem]"/> </button>
 
             <ArticleList onEdit={openModalForEdit} />

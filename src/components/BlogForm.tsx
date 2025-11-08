@@ -3,7 +3,7 @@ import type { Blog } from "../types";
 import { useBlog } from "../shared/BlogContext";
 
 interface BlogProps {
-  existingBlog?: Blog;
+  existingBlog: Blog | null;
   onClose: () => void;
 }
 
