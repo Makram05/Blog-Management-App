@@ -1,4 +1,4 @@
-import { FaSearch, FaUser } from "react-icons/fa"
+import { FaSearch } from "react-icons/fa"
 import { FaCircleUser } from "react-icons/fa6"
 
 const Navigation = () => {

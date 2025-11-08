@@ -1,6 +1,6 @@
 import { FaCircleUser } from "react-icons/fa6";
 
-const UserCard = ({ index, person }: any) => {
+const UserCard = ({  person }: any) => {
   return (
     <div className="flex items-center justify-between ">
      
